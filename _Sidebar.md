@@ -1,6 +1,6 @@
 ### [Home](https://github.com/ObliviousMan/ClashKit/wiki)
 
-### ClashKit Categories
+### Categories
 
  * Kits 
    * [Common](https://github.com/ObliviousMan/ClashKit/wiki/Common_Kits)
