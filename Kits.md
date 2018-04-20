@@ -1,0 +1,8 @@
+Common
+
+Rare
+
+Epic
+
+Legendary
+
