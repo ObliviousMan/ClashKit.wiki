@@ -8,7 +8,7 @@ _Who the heck taught these guys how to throw spears?_
 _A pile of bones._
 
 ### Wizard
-The most awesome man to ever set foot in the arenas
+The most awesome man to ever set foot in an arena
 
 ### Musketeer
 
