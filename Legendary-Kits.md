@@ -1,11 +1,29 @@
-Night Witch
+### Night Witch
 
-Executioner
+Battle Staff
 
-Electro Wizard
+### Executioner
 
-Magic Archer
+Executioner's Axe
 
-Dragon
+### Electro Wizard
 
-Inferno Dragon
+Electro Chain
+
+Overload
+
+### Magic Archer
+
+Magic Bow
+
+### Dragon
+
+Dragon Breath
+
+Dragon Wings
+
+### Inferno Dragon
+
+Molten Beam
+
+Dragon Wings
