@@ -1,21 +1,25 @@
-Royal Giant
+### Royal Giant
+_Destroying enemies with his massive cannon is his job; making a raggedy beard look good is his passion._
 
-Spear Goblin
+### Spear Goblin
+_Who the heck taught these guys how to throw spears?_
 
-Skeleton
+### Skeleton
+_A pile of bones._
 
-Wizard
+### Wizard
+The most awesome man to ever set foot in the arenas
 
-Musketeer
+### Musketeer
 
-Valkyrie
+### Valkyrie
 
-Lumberjack
+### Lumberjack
 
-Golem
+### Golem
 
-Bandit
+### Bandit
 
-Prince
+### Prince
 
-Princess
+### Princess
