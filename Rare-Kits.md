@@ -15,6 +15,8 @@ Sword
 
 Balloon Strike
 
+Wall Breaker
+
 ### Wizard
 The most awesome man to ever set foot in an arena
 
