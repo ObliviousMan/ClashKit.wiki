@@ -1,1 +1,5 @@
-Common
+Barbarian
+
+Archer
+
+Boxer Giant
