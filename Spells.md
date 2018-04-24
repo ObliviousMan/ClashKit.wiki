@@ -51,4 +51,4 @@ Poisons players hit within the spell radius.
 
 Drags enemies to its center while dealing damage over time.
 
-![](https://i.imgur.com/HazCLJg.png)
+![](https://i.imgur.com/OoH8suQ.png)
