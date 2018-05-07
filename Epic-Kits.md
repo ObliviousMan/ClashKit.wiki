@@ -6,9 +6,9 @@ Breach
 
 ### Hunter
 
-Hunting Rifle
+Rifle
 
-Tracking Sense
+Hunting Sense
 
 ### Healer 
 
