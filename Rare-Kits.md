@@ -8,14 +8,11 @@ _Who the heck taught these guys how to throw spears?_
 
 Spear
 
-### Skeleton
-_A pile of bones._
-
-Sword
+### Bomber
 
 Balloon Strike
 
-Wall Breaker
+Bomb
 
 ### Wizard
 The most awesome man to ever set foot in an arena
